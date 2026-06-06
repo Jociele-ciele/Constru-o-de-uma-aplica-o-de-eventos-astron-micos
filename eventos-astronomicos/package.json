@@ -1,0 +1,9 @@
+{
+  "name": "eventos-astronomicos",
+  "version": "1.0.0",
+  "description": "Monitor simples de chuvas de meteoros",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js"
+  }
+}
